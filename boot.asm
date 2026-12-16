@@ -23,7 +23,7 @@ halt:
 	jmp halt
 
 message:
-	db "Hello, world!", 0
+	db "Hello, kernel!", 0
 
 	times 510 - ($ - $$) db 0
 	dw 0xaa55
